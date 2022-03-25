@@ -1,5 +1,6 @@
 ## 基礎学習
-[]()<br>
+[Laravel学習帳](https://laraweb.net/)<br>
+[Laravelの教科書](https://biz.addisteria.com/)<br>
 ## 環境構築
 []()<br>
 ## Docker
