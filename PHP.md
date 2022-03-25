@@ -7,7 +7,8 @@ PHPを使えるようになりたいけど、具体的に何をどう勉強し�
 ## 便利系
 []()<br>
 ## 環境構築
-[]()<br>
+[MacBook Homebrew PHP インストール](https://zenn.dev/datchlive/articles/c1faecb382355f)<br>
+[MacBook M1 Homebrew PHP インストール](https://tech.amefure.com/php-homebrew)<br>
 ## バグ・トラブル
 []()<br>
 ## PDO
