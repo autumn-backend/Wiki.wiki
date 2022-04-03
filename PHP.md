@@ -9,6 +9,7 @@ PHPを使えるようになりたいけど、具体的に何をどう勉強し�
 ## 環境構築
 [MacBook Homebrew PHP インストール](https://zenn.dev/datchlive/articles/c1faecb382355f)<br>
 [MacBook M1 Homebrew PHP インストール](https://tech.amefure.com/php-homebrew)<br>
+[MAMP HTML上でPHPを実行する方法](https://qiita.com/TetsuTaka/items/0e97ee47fd0ac439861d)<br>
 ## バグ・トラブル
 []()<br>
 ## PDO
